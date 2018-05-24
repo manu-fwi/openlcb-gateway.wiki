@@ -11,7 +11,7 @@ These tow programs have json formatted config files:
 
 {"server_ip":"192.168.0.1","server_base_port":50000}
 
-If it does not find it it will set "reasonable defaults": server IP/port is 12.0.0.1:50000
+If it does not find it it will set "reasonable defaults": server IP/port is 127.0.0.1:50000
 
 -cmri_net_serial.cfg contains a json formatted dict, an example follows:
 
