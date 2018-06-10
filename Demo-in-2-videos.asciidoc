@@ -12,4 +12,8 @@ Screenshots:
 
 - the CDI window (https://drive.google.com/file/d/1f88KybsGagWwC8Duwpx9tS7lBpWY93q2/view?usp=sharing) where you can see in Channel 1 the 2 events sent by the first input state changes. You can also see the IOX expansion partly.
 
--
+- The openlcb monitor (https://drive.google.com/file/d/1pTeSsqg9JUEFQpX7P6kzK1uKbhhMNgA1/view?usp=sharing) where you can see the events received when toggling the switch one the cpnode input.
+
+- The openlcb frame generator of jmri (https://drive.google.com/file/d/1T_a7RuM1f2Q_HWobwPO8P-6k7raZrF2I/view?usp=sharing): to the right of the "Send event produced" button you can see the event that will switch off the led.
+
+Hope this helps to figure out what all this is doing.
