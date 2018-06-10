@@ -1,0 +1,10 @@
+The 2 videos show how you can wire up a cpnode (here on a arduino mega) to jmri using openlcb.
+On the laptop are running: jmri and openlcb-gateway+cmri_net_serial programs.
+- openlcb-gateway is handling all the openlcb mumbo-jumbo (events, CDI, memory reads/writes, alias negotiation...). The gateway connects to jmri using network so can be far and using wifi if needed
+- the cmri_net_serial program is the one in charge of talking to the cpnode; here it runs on the laptop but it actually connects via the net, so it can be far and connect via wifi to the gateway program
+The cpnode (v1.5 of the firmware) is 8INS/8OUTS no IOX. Only one input is wired to a temp switch and an out to a LED.
+
+First video (https://drive.google.com/file/d/1ATK-lmClALq46nAm7Fvy5wuM5Gm9e--G/view?usp=sharing) shows the JMRI openlcb frame monitor on top and you can guess (more than see) that when button is pressed/released an event is generated and dispatched.
+
+Second video (https://drive.google.com/file/d/1QS9mCfaYUV-8uIw6zff_x4Q_qTIpexEa/view?usp=sharing) shows how you control the cpnode output by sending an event (the correspondance of the event with the output or input for that matter is made using CDI, cf screen shots below).
+
