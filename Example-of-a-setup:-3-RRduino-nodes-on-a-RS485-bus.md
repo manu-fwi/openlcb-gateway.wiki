@@ -16,19 +16,19 @@ Config files needed:
 
 -RR_duino_net_serial.cfg:
 
-``{
+`{`
 
-"serial_port":"/dev/ttyACM1",
+`"serial_port":"/dev/ttyACM1",`
 
-"serial_speed":115200,
+`"serial_speed":115200,`
 
-"openlcb_gateway_ip":"127.0.0.1",
+`"openlcb_gateway_ip":"127.0.0.1",`
 
-"openlcb_gateway_port":50001,
+`"openlcb_gateway_port":50001,`
 
-"nodes_ID_filename":"RR_duino_nodes_DB.cfg"
+`"nodes_ID_filename":"RR_duino_nodes_DB.cfg"`
 
-}``
+`}`
 
 -RR_duino_nodes_DB.cfg:
 
