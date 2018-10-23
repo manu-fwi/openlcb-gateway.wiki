@@ -10,4 +10,4 @@ On the left hand side you have the CDI config window, this one corresponds to th
 
 **This setup also works even without JMRI as the gateway propagates events/messages to all nodes.**
 
-You can also watch the small video showing the way the leds are switching ON/OFF depending on the pushbutton state:[video](https://github.com/manu-fwi/openlcb-gateway/blob/master/pictures/3RRduino-rs485.mp4)
+You can also watch the small video showing the way the leds are switching ON/OFF depending on the pushbutton state:[Video](https://drive.google.com/open?id=1MJns-Ke6d9fvkCm9wVsH-qA_ROC0BA4c)
