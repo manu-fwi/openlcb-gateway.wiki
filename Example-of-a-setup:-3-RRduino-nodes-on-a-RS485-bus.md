@@ -44,4 +44,6 @@ Basically this one describes the serial port used to connect to the RS485 bus an
 
 `}`
 
-This one just describes the nodes on the RS485 bus as pairs: "full ID":bus address. All the nodes config are stored in the nodes EEPROM and fetched via bus commands.
+This one just describes the nodes on the RS485 bus as pairs: "full ID":bus address.
+
+All the nodes config are stored in the nodes EEPROM and fetched via bus commands.
