@@ -30,9 +30,12 @@ Config files needed:
 
 `}`
 
+Basically this one describes the serial port used to connect to the RS485 bus and the ip and port to connect to the gateway; this is used by the helper program that will manage the bus with RR-duino nodes (can be on another computer than the one running the gateway).
+
 -RR_duino_nodes_DB.cfg:
 
 `{`
+
 `"2002002":1,`
 
 `"2002003":2,`
@@ -40,3 +43,5 @@ Config files needed:
 `"2002004":3`
 
 `}`
+
+This one just describes the nodes on the RS485 bus as pairs: "full ID":bus address. All the nodes config are stored in the nodes EEPROM and fetched via bus commands.
