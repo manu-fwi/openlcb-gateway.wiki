@@ -8,6 +8,8 @@ First video (https://drive.google.com/file/d/1zkdZe358Njx4FC2O88Vg4UyaZJlJHQwR/v
 
 Second video (https://drive.google.com/file/d/1QS9mCfaYUV-8uIw6zff_x4Q_qTIpexEa/view?usp=sharing) shows how you control the cpnode output by sending an event (the correspondance of the event with the output or input for that matter is made using CDI, cf screen shots below).
 
+The third video (https://drive.google.com/open?id=1MJns-Ke6d9fvkCm9wVsH-qA_ROC0BA4c) shows a turnout controlled by an RR-duino node (cf github.com/manu-fwi/RR-duino). The push button generates openlcb events that are consumed by the turnout. Moreover the turnout generates events when it reaches its final position (it is moved by a servo at relatively slow pace) which are consumed by the node to control 2 outputs (the leds). All of this is completely autonomous, JMRI is not even needed.
+
 Screenshots:
 
 - the CDI window (https://drive.google.com/file/d/1f88KybsGagWwC8Duwpx9tS7lBpWY93q2/view?usp=sharing) where you can see in Channel 1 the 2 events sent by the first input state changes. You can also see the IOX expansion partly.
