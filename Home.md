@@ -5,7 +5,7 @@ openlcb-gateway.py: this is the main server which is listening on two ports: by 
 
 cmri_net_serial.py : this helper program communicates with your cmri node(s) via ttyUSB0; it will connect to the main server via port 50001 (or the port you setup for the gateway+1) but you dont have to worry about it.
 
-These tow programs have json formatted config files:
+These two programs have json formatted config files:
 
 -openlcb_gateway.cfg contains a dict (json formatted) here is an example:
 
@@ -29,15 +29,13 @@ If it does not find it it will set "reasonable defaults": server IP/port is 127.
 
 }
 
-the first 4 entries are self-explanatory, the "nodes_ID_list" lists all nodes managed by this client (its a number in base 10).
+the first 4 entries are self-explanatory, the "nodes_ID_list" lists all nodes (full ID) managed by this client (its a number in base 10).
 
 Moreover you need a third file which contains the nodes "DB": it describes all nodes (in json format also). It can be empty, any nodes started by cmri_net_serial will just be set up very basically (eg: all events will be 0.0.0.0.0.0.0.0) you need to use CDI config to set things correctly (ans this will be automatically saved every 10s).
 
-The file is cmri_net_bus_db.cfg using a JSON format, see below an very minimal example:
+The file is cmri_net_bus_db.cfg using a JSON format, see below an very minimal example for a SUSIC node type "N" (24 bits) and 2 Inputs cards and one Ouputs card:
 
-[{"fullID": 2203631397546, "cmri_node_add": 1, "IO_config": 2}]
-
-This means that the node ID is 2203631397546, its node address (cmri address) is 1, and its type is 2 (8 I / 8 O).
+[{"fullID": 2203631397546, "cmri_node_add": 1, "version": 1, "name": "SUSIC-test-1", "description": "SUSIC test for olcbgw", "type": "N", "cards_sets": ["IO", "I"]}]
 
 So create the files, launch both programs when they are connected you can launch JMRI; you should see the nodes using CDI editor inside JMRI.
 
