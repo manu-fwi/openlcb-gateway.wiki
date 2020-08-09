@@ -7,13 +7,15 @@ cmri_net_serial.py : this helper program communicates with your CMRI node(s) via
 
 These two programs have JSON formatted config files:
 
-* openlcb_gateway.cfg contains a dict (JSON formatted) here is an example:
+### openlcb_gateway.cfg
+Contains a dict (JSON formatted) here is an example:
 
 `{"server_ip":"192.168.0.1","server_base_port":50000}`
 
 If it does not find it, it will set "reasonable defaults": server IP/port is 127.0.0.1:50000
 
-* cmri_net_serial.cfg contains a json formatted dict, an example follows:
+### cmri_net_serial.cfg
+Contains a json formatted dict, an example follows:
 
 
     {
@@ -24,13 +26,20 @@ If it does not find it, it will set "reasonable defaults": server IP/port is 127
     "nodes_ID_list":[2203631397546]
     }
 
-the first 4 entries are self-explanatory, the "nodes_ID_list" lists all nodes (full ID) managed by this client (its a number in base 10).
+The first 4 entries are self-explanatory, the "nodes_ID_list" lists all nodes (full ID) managed by this client (its a number in base 10).
 
 Moreover, you need a third file which contains the nodes "DB": it describes all nodes (in JSON format also). It can be empty, any nodes started by cmri_net_serial will just be set up very basically (eg: all events will be 0.0.0.0.0.0.0.0) you need to use CDI config to set things correctly (and this will be automatically saved every 10s).
 
 The file is cmri_net_bus_db.cfg using a JSON format, see below a very minimal example for a SUSIC node type "N" (24 bits) and 2 Inputs cards and one Outputs card:
 
-`[{"fullID": 2203631397546, "cmri_node_add": 1, "version": 1, "name": "SUSIC-test-1", "description": "SUSIC test for olcbgw", "type": "N", "cards_sets": ["IO", "I"]}]`
+    [{"fullID": 2203631397546,
+      "cmri_node_add": 1,
+      "version": 1,
+      "name": "SUSIC-test-1",
+      "description": "SUSIC test for olcbgw",
+      "type": "N",
+      "cards_sets": ["IO", "I"]}
+    ]
 
 So create the files, launch both programs when they are connected you can launch JMRI; you should see the nodes using CDI editor inside JMRI.
 
