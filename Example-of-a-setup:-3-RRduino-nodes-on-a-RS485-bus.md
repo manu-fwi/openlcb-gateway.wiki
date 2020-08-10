@@ -14,35 +14,25 @@ You can also watch the small video showing the way the leds are switching ON/OFF
 
 Config files needed:
 
--RR_duino_net_serial.cfg:
+### RR_duino_net_serial.cfg:
 
-`{`
-
-`"serial_port":"/dev/ttyACM1",`
-
-`"serial_speed":115200,`
-
-`"openlcb_gateway_ip":"127.0.0.1",`
-
-`"openlcb_gateway_port":50001,`
-
-`"nodes_ID_filename":"RR_duino_nodes_DB.cfg"`
-
-`}`
+    {
+      "serial_port":"/dev/ttyACM1",
+      "serial_speed":115200,
+      "openlcb_gateway_ip":"127.0.0.1",
+      "openlcb_gateway_port":50001,
+      "nodes_ID_filename":"RR_duino_nodes_DB.cfg"
+    }
 
 Basically this one describes the serial port used to connect to the RS485 bus and the ip and port to connect to the gateway; this is used by the helper program that will manage the bus with RR-duino nodes (can be on another computer than the one running the gateway).
 
--RR_duino_nodes_DB.cfg:
+### RR_duino_nodes_DB.cfg:
 
-`{`
-
-`"2002002":1,`
-
-`"2002003":2,`
-
-`"2002004":3`
-
-`}`
+    {
+      "2002002":1,
+      "2002003":2,
+      "2002004":3
+    }
 
 This one just describes the nodes on the RS485 bus as pairs: "full ID":bus address.
 
