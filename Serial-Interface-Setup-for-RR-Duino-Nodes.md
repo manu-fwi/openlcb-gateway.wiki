@@ -1,3 +1,5 @@
+# RR_duino_net_serial.py
+
 3 RRduino nodes (one UNO, one MEGA and one LEONARDO) connected on a RS485 bus (half-duplex at 38400 bauds), the link to the computer is done via another Leonardo setup as a USB to RS485 interface.
 
 ![Hardware setup](https://github.com/manu-fwi/openlcb-gateway/blob/master/pictures/setup3-RRduino.jpg)
