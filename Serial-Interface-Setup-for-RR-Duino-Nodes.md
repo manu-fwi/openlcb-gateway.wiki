@@ -34,6 +34,8 @@ Basically this one describes the serial port used to connect to the RS485 bus an
       "2002004":3
     }
 
-This one just describes the nodes on the RS485 bus as pairs: "full ID":bus address.
+This one just describes the nodes on the RS485 bus as pairs: "full ID":bus address.  All the nodes config are stored in the nodes EEPROM and fetched via bus commands.
 
-All the nodes config are stored in the nodes EEPROM and fetched via bus commands.
+Once you have the configuration files setup, start the RR_duino_net_serial.py program.
+
+    python3 RR_duino_net_serial.py
