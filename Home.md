@@ -8,6 +8,8 @@ This is the main server which is listening on two ports:
 * server_base_port: by default 50000 on which JMRI must connect (OpenLCB / CAN via gridconnect Network interface / IP / port 50000 / protocol OpenLCB)
 * server_base_port+1 : this port listens for the serial interface programs that communicate with the CMRI or RR-Duino network nodes.
 
+This program has one configuration file.
+
 ### openlcb_gateway.cfg
 Contains a dict (JSON formatted) here is an example:
 
