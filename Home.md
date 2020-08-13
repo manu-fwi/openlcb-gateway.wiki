@@ -25,7 +25,7 @@ Once you have this initial configuration file setup, you can start the gateway p
     python3 openlcb_gateway.py
 
 # Serial Interface Program
-Now that you have the gateway running, it time to connect your RS485 network of nodes to the gateway. To setup the serial interface program, follow one of the wiki pages listed below.
+Now that you have the gateway running, it is time to connect your RS485 network of nodes to the gateway. To setup the serial interface program, follow one of the wiki pages listed below.
 
 * [Serial Interface Setup for CMRI Nodes](https://github.com/manu-fwi/openlcb-gateway/wiki/Serial-Interface-Setup-for-CMRI-Nodes)
 * [Serial Interface Setup for RR Duino Nodes](https://github.com/manu-fwi/openlcb-gateway/wiki/Serial-Interface-Setup-for-RR-Duino-Nodes)
