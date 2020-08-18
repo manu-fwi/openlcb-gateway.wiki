@@ -20,6 +20,8 @@ Contains a dict (JSON formatted) here is an example:
 
 If it does not find it, it will set "reasonable defaults": server IP/port is 127.0.0.1:50000
 
+**NOTE**: The server_ip is the IP address the gateway will listen on.  If your PC/Pi has multiple IP, then you must choose which one to listen on.  The IP address should also be the IP address used when configuring your Serial Interfaces (CMRI/RR-duino).
+
 Once you have this initial configuration file setup, you can start the gateway program.
 
     python3 openlcb_gateway.py
